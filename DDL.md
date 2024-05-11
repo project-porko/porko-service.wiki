@@ -8,7 +8,7 @@ CREATE TABLE member (
     road_name VARCHAR(255) NOT NULL,
     detail VARCHAR(30) NOT NULL,
     gender ENUM ('MALE','FEMALE') NOT NULL,
-    is_promotion_agree BIT(1) NOT_NULL,
+    is_promotion_agree BIT(1) NOT NULL,
     created_at datetime(6) NOT NULL,
     CONSTRAINT pk_member PRIMARY KEY (id)
 ) engine=InnoDB;

@@ -12,7 +12,7 @@
 | style     | 코드 스타일 혹은 포맷 등에 관한 커밋            |
 | perf      | 성능 개선에 대한 커밋                     |
 
-[Project Commit Convention](https://github.com/project-porko/porko-service/issues/labels)
-[참조 : AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
+- [Project Commit Convention](https://github.com/project-porko/porko-service/issues/labels)
+- [참조 : AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
 ---
 

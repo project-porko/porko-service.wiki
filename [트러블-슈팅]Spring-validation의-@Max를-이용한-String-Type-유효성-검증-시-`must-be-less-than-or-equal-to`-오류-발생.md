@@ -40,5 +40,6 @@ SignUpRequest 객체의 name 항목에 spring validation의 @Max(10) 어노테�
 
 ## 결론
 Spring validation 의존성에서 제공하는 @Min, @Max는 숫자에 관련된 유휴성 검증을 제공하므로 String 타입의 name 항목 검증을 위해 @Size를 적용하여 해결
+
 ![image](https://github.com/project-porko/porko-service/assets/14158670/da2c883a-0c10-467f-9449-0140b7d824f7)
 

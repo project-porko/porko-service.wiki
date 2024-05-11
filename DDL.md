@@ -1,5 +1,5 @@
-DBMS : MySQL 8.0
-Dialect : MySQL8Dialect
+### DBMS : MySQL 8.0
+### Dialect : MySQL8Dialect
 
 ```sql
 CREATE TABLE member (

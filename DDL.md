@@ -1,6 +1,7 @@
-### DBMS : MySQL 8.0
-### Dialect : MySQL8Dialect
-### 추출 library : JPA Buddy
+# porko database table DDL
+> - DBMS : MySQL 8.0
+> - Dialect : MySQL8Dialect
+> - 추출 library : JPA Buddy
 
 ```sql
 CREATE TABLE member (

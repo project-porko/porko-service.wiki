@@ -12,3 +12,10 @@
   - [ ] NonRepeatable Read
   - [ ] Phantom Read
 - [ ] Spring @Transactional의 propagation과 isolation에 대한 이해
+  - [ ] REQUIRED
+  - [ ] SUPPORTS
+  - [ ] MANDATORY
+  - [ ] REQUIRES NEW
+  - [ ] NOT SUPPORTED
+  - [ ] NEVER
+  - [ ] NESTED

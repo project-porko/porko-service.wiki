@@ -6,7 +6,6 @@
   - [ ] READ COMMITTED
   - [ ] REPEATABLE READ
   - [ ] SERIALIZABLE
-출처: https://mangkyu.tistory.com/299 [MangKyu's Diary:티스토리]
 - [ ] 격리 레벨에 따라 발생할 수 있는 문제점 인식
   - [ ] Dirty Read
   - [ ] NonRepeatable Read

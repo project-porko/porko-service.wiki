@@ -20,7 +20,7 @@ public class TestSecurityConfig {
 
 ```
 
-## WebLayerTestClass
+## Web layer test classes
 ```java
 @DisplayName("Controller:Member")
 @Import(TestSecurityConfig.class) // 인증된 사용자 Mock 적용을 위한 TestSecurityConfig 설정 적용

@@ -2,8 +2,7 @@
 @Import(SecurityConfig.class) // SecurityConfig에 작성된 기본 인증/인가 정책을 따름
 public class TestSecurityConfig {
     @MockBean
-    private InMemoryUserDetailsManager inMemoryUserDetailsManager; 
-// InMomory 환경에서 Mocking된 인증된 사용자 정보 제공을 위한 UserDetailsService 구현체
+    private InMemoryUserDetailsManager inMemoryUserDetailsManager; // InMomory 환경에서 Mocking된 인증된 사용자 정보 제공을 위한 UserDetailsService 구현체
 
     @BeforeTestMethod
     public void securitySetUp() {

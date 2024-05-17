@@ -35,3 +35,17 @@ class MemberControllerTest extends MemberControllerTestHelper {
     }
 }
 ```
+
+```java
+@RestController
+@RequiredArgsConstructor
+public class MemberController {
+    private final MemberService memberService;
+
+    @GetMapping("me")
+    ResponseEntity<?> me(@AuthenticationPrincipal LoginUser loginUser) { // SecurityContextHolder에 저장된 인증된 사용자 Mock Principal을 @AuthenticationPrincipal을 통해 주입
+        MemberResponse memberResponse = memberService.loadMemberById(loginUser.getId());
+        return ResponseEntity.ok(memberResponse);
+    }
+}
+```

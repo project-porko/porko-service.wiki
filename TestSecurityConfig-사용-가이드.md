@@ -1,5 +1,6 @@
 ## Test Profiles에서 Mocking된 인증된 사용자 적용을 위한 TestSecurityConfig 사용 가이드
 
+## TestSecurityConfig.java
 ```java
 @Import(SecurityConfig.class) // SecurityConfig에 작성된 기본 인증/인가 정책을 따름
 public class TestSecurityConfig {
@@ -19,6 +20,7 @@ public class TestSecurityConfig {
 
 ```
 
+## WebLayerTestClass
 ```java
 @DisplayName("Controller:Member")
 @Import(TestSecurityConfig.class) // 인증된 사용자 Mock 적용을 위한 TestSecurityConfig 설정 적용

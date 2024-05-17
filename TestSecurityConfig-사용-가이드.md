@@ -23,10 +23,10 @@ public class TestSecurityConfig {
 ## Web layer test classes
 ```java
 @DisplayName("Controller:Member")
-@Import(TestSecurityConfig.class) // 인증된 사용자 Mock 적용을 위한 TestSecurityConfig 설정 적용
+**@Import(TestSecurityConfig.class) // 인증된 사용자 Mock 적용을 위한 TestSecurityConfig 설정 적용**
 class MemberControllerTest extends MemberControllerTestHelper {
     @Test
-    @WithUserDetails(value = "porkoTestMemberId", setupBefore = TestExecutionEvent.TEST_EXECUTION) // SecurityContextHolder에 저장된 porkoTestMemberId의 이름을 가지는 인증된 사용자 Mock 적용
+**    @WithUserDetails(value = "porkoTestMemberId", setupBefore = TestExecutionEvent.TEST_EXECUTION) // SecurityContextHolder에 저장된 porkoTestMemberId의 이름을 가지는 인증된 사용자 Mock 적용**
     @DisplayName("me")
     void me() throws Exception {
         get().url("/member/me")
@@ -43,7 +43,7 @@ public class MemberController {
     private final MemberService memberService;
 
     @GetMapping("me")
-    ResponseEntity<?> me(@AuthenticationPrincipal LoginUser loginUser) { // SecurityContextHolder에 저장된 인증된 사용자 Mock Principal을 @AuthenticationPrincipal을 통해 주입
+    ResponseEntity<?> me(**@AuthenticationPrincipal LoginUser loginUser**) { // SecurityContextHolder에 저장된 인증된 사용자 Mock Principal을 @AuthenticationPrincipal을 통해 주입
         MemberResponse memberResponse = memberService.loadMemberById(loginUser.getId());
         return ResponseEntity.ok(memberResponse);
     }

@@ -5,7 +5,7 @@ services:
   mysql:
     container_name: porko-mysql
     image: mysql:8.0
-    command: mysqld --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    command: mysqld --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci --lower_case_table_names=1
     ports:
       - "3306:3306"
     volumes:
@@ -18,10 +18,4 @@ services:
       - MYSQL_ROOT_PASSWORD=porko-root-pw
       - MYSQL_USER=porko-local
       - MYSQL_PASSWORD=porko-local-pw
-```
-
-## db/conf.d/my.cnf 
-```config
-[mysqld]
-lower_case_table_names=1
 ```

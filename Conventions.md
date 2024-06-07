@@ -44,96 +44,61 @@ EX) feature/#1-sign-up-api
 ```tree
 ├─porko-common
 │  └─src
-│      ├─main
-│      │  ├─java.io.porko
-│      │  │  ├─exception
-│      │  │  │  ├─event
-│      │  │  │  ├─handler
-│      │  │  │  └─response
-│      │  │  │      └─invalid
-│      │  │  └─utils
-│      └─test
-│          ├─java.io.porko
-│          │  └─config
-│          │      ├─base
-│          │      │  ├─business
-│          │      │  ├─persistence
-│          │      │  └─presentation
-│          │      ├─fixture
-│          │      ├─jpa
-│          │      ├─p6spy
-│          │      └─utils
+│     ├─main
+│     │  └─java.io.porko
+│     │     ├─exception
+│     │     │  ├─event
+│     │     │  ├─handler
+│     │     │  └─response
+│     │     └─utils
+│     └─test
+│        └─java.io.porko
+│           └─config
+│              ├─base
+│              │  ├─business
+│              │  ├─persistence
+│              │  └─presentation
+│              ├─fixture
+│              ├─jpa
+│              ├─p6spy
+│              └─utils
 ├─porko-properties
 │  ├─application
 │  │  ├─environment
 │  │  └─properties
 │  └─docker
 └─porko-service
-    └─src
-        ├─main
-        │  ├─java.io.porko
-        │  │  ├─auth
-        │  │  │  ├─config
-        │  │  │  ├─controller
-        │  │  │  ├─domain
-        │  │  │  ├─exception
-        │  │  │  ├─filter
-        │  │  │  ├─service
-        │  │  │  └─utils
-        │  │  ├─budget
-        │  │  │  ├─controller
-        │  │  │  ├─domain
-        │  │  │  ├─exception
-        │  │  │  ├─repo
-        │  │  │  └─service
-        │  │  ├─config
-        │  │  │  ├─cache
-        │  │  │  ├─jpa
-        │  │  │  ├─querydsl
-        │  │  │  └─swagger
-        │  │  ├─consumption
-        │  │  │  └─domain
-        │  │  ├─history
-        │  │  │  ├─controller
-        │  │  │  ├─domain
-        │  │  │  ├─exception
-        │  │  │  ├─repo
-        │  │  │  └─service
-        │  │  ├─member
-        │  │  │  ├─controller
-        │  │  │  ├─domain
-        │  │  │  ├─exception
-        │  │  │  ├─facade
-        │  │  │  ├─repo
-        │  │  │  └─service
-        │  │  └─widget
-        │  │      ├─controller
-        │  │      ├─domain
-        │  │      ├─exception
-        │  │      ├─repo
-        │  │      └─service
-        └─test
-            ├─java.io.porko
+   └─src
+      ├─main
+      │  └─java.io.porko
+      │     ├─domain
+      │     │  ├─auth
+      │     │  │  ├─adapter
+      │     │  │  ├─application
+      │     │  │  ├─domain
+      │     │  │  ├─exception
+      │     │  │  └─persistence
+      │     │  ├─budget
+      │     │  ├─consumption
+      │     │  ├─history
+      │     │  ├─member
+      │     │  └─widget
+      │     └─global
+      │        └─config      
+      └─test
+         ├─java.io.porko
+            └─domain
             │  ├─auth
-            │  │  ├─controller
-            │  │  └─domain
-            │  ├─config
-            │  │  ├─base
-            │  │  ├─cache
-            │  │  ├─querydsl
-            │  │  └─security
+            │  ├─consumption
             │  ├─history
             │  ├─member
-            │  │  ├─controller
-            │  │  ├─facade
-            │  │  ├─repo
-            │  │  └─service
             │  └─widget
-            │      ├─controller
-            │      ├─domain
-            │      ├─fixture
-            │      ├─repo
-            │      └─service
+            └─global
+               └─config 
+                  ├─base 
+                  ├─cache 
+                  ├─querydsl
+                  └─security
 ```
 
 

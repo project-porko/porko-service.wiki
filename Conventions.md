@@ -42,74 +42,100 @@ EX) feature/#1-sign-up-api
 > 프로젝트를 운영 하다보면 소스코드 분류 역할을 담당하는 package가 중복되거나 작업자 변경 등의 단순한 이유로 분리 되어 package명 자체가 가지는 의미가 퇴색되는 경우가 종종 있다. 사전에 인식한 이러한 문제를 방지하고 명확한 기준과 가독성, 코드 응집력을 가진 도메인 중심의 package 구조를 설계한다.
 
 ```tree
-└── src
-    ├── main
-    │   ├── java
-    │   │   ├── BoardApplication.java
-    │   │   ├── domain
-    │   │   │   ├── board
-    │   │   │   │   ├── controller
-    │   │   │   │   │   └── BoardController.java
-    │   │   │   │   ├── exception
-    │   │   │   │   │   └── BoardNotFoundException.java
-    │   │   │   │   ├── model
-    │   │   │   │   │   ├── dto
-    │   │   │   │   │   │   ├── request
-    │   │   │   │   │   │   │   └── CreateBoardReqeust.java
-    │   │   │   │   │   │   └── response
-    │   │   │   │   │   │       └── CreateBoardResponse.java
-    │   │   │   │   │   └── entity
-    │   │   │   │   │       ├── Board.java
-    │   │   │   │   │       └── BoardStatus.java
-    │   │   │   │   ├── repository
-    │   │   │   │   │   ├── BoardQueryRepository.java
-    │   │   │   │   │   ├── BoardQueryRepositoryImpl.java
-    │   │   │   │   │   └── BoardRepository.java
-    │   │   │   │   └── service
-    │   │   │   │       └── BoardService.java
-    │   │   │   └── user
-    │   │   │       ├── controller
-    │   │   │       ├── exception
-    │   │   │       ├── model
-    │   │   │       │   ├── dto
-    │   │   │       │   └── entity
-    │   │   │       ├── repository
-    │   │   │       └── service
-    │   │   ├── global
-    │   │   │   ├── common
-    │   │   │   │   ├── Auditor.java
-    │   │   │   │   ├── AuditorAwareImpl.java
-    │   │   │   │   ├── AuthenticationRequest.java
-    │   │   │   │   ├── EnumType.java
-    │   │   │   │   ├── PageRequest.java
-    │   │   │   │   └── PageResponse.java
-    │   │   │   ├── config
-    │   │   │   │   ├── application
-    │   │   │   │   │   └── ApplicationConfig.java
-    │   │   │   │   ├── jpa
-    │   │   │   │   │   └── DataJpaAuditorConfig.java
-    │   │   │   │   └── security
-    │   │   │   │       ├── AuthenticationEndpointByRoles.java
-    │   │   │   │       └── SecurityConfig.java
-    │   │   │   ├── error
-    │   │   │   │   ├── ErrorCode.java
-    │   │   │   │   ├── ErrorDetail.java
-    │   │   │   │   └── ErrorResponse.java
-    │   │   │   ├── utils
-    │   │   │   │   └── LocalDateTimeUtils.java
-    │   │   │   └── validator
-    │   │   │       ├── EmailDuplicationValidator.java
-    │   │   │       └── EmailUnique.java
-    │   │   └── infra
-    │   │       ├── email
-    │   │       │   └── EmailResponse.java
-    │   │       └── s3
-    │   │           └── S3Client.java
-    │   └── resources
-    └── test
-        ├── java
-        └── resources
+├─porko-common
+│  └─src
+│      ├─main
+│      │  ├─java.io.porko
+│      │  │  ├─exception
+│      │  │  │  ├─event
+│      │  │  │  ├─handler
+│      │  │  │  └─response
+│      │  │  │      └─invalid
+│      │  │  └─utils
+│      └─test
+│          ├─java.io.porko
+│          │  └─config
+│          │      ├─base
+│          │      │  ├─business
+│          │      │  ├─persistence
+│          │      │  └─presentation
+│          │      ├─fixture
+│          │      ├─jpa
+│          │      ├─p6spy
+│          │      └─utils
+├─porko-properties
+│  ├─application
+│  │  ├─environment
+│  │  └─properties
+│  └─docker
+└─porko-service
+    └─src
+        ├─main
+        │  ├─java.io.porko
+        │  │  ├─auth
+        │  │  │  ├─config
+        │  │  │  ├─controller
+        │  │  │  ├─domain
+        │  │  │  ├─exception
+        │  │  │  ├─filter
+        │  │  │  ├─service
+        │  │  │  └─utils
+        │  │  ├─budget
+        │  │  │  ├─controller
+        │  │  │  ├─domain
+        │  │  │  ├─exception
+        │  │  │  ├─repo
+        │  │  │  └─service
+        │  │  ├─config
+        │  │  │  ├─cache
+        │  │  │  ├─jpa
+        │  │  │  ├─querydsl
+        │  │  │  └─swagger
+        │  │  ├─consumption
+        │  │  │  └─domain
+        │  │  ├─history
+        │  │  │  ├─controller
+        │  │  │  ├─domain
+        │  │  │  ├─exception
+        │  │  │  ├─repo
+        │  │  │  └─service
+        │  │  ├─member
+        │  │  │  ├─controller
+        │  │  │  ├─domain
+        │  │  │  ├─exception
+        │  │  │  ├─facade
+        │  │  │  ├─repo
+        │  │  │  └─service
+        │  │  └─widget
+        │  │      ├─controller
+        │  │      ├─domain
+        │  │      ├─exception
+        │  │      ├─repo
+        │  │      └─service
+        └─test
+            ├─java.io.porko
+            │  ├─auth
+            │  │  ├─controller
+            │  │  └─domain
+            │  ├─config
+            │  │  ├─base
+            │  │  ├─cache
+            │  │  ├─querydsl
+            │  │  └─security
+            │  ├─history
+            │  ├─member
+            │  │  ├─controller
+            │  │  ├─facade
+            │  │  ├─repo
+            │  │  └─service
+            │  └─widget
+            │      ├─controller
+            │      ├─domain
+            │      ├─fixture
+            │      ├─repo
+            │      └─service
 ```
+
 
 ### First Depth Layer
 - domain : 서비스 도메인 관련 비지니스 로직을 다루는 중심 모듈 계층

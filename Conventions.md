@@ -75,7 +75,7 @@ EX) feature/#1-sign-up-api
       │     │  ├─auth
       │     │  │  ├─adapter
       │     │  │  ├─application
-      │     │  │  ├─domain
+      │     │  │  ├─entity
       │     │  │  ├─exception
       │     │  │  └─persistence
       │     │  ├─budget
@@ -111,12 +111,12 @@ EX) feature/#1-sign-up-api
 
 ### Second Depth Layer
 #### Domain package의 하위 depth package
-- controller : Controller
+- adapter: Controller
   - model : 요청/응답 객체
-- service : 비지니스 로직 처리 부
-- repo : 데이터 접근 계층
-- domain : 데이터 포장 객체 (JPA Entity)
+- application: 비지니스 로직 처리 부
+- entity: 데이터 포장 객체 (JPA Entity)
 - excpetion : 도메인이 발생시키는 예외 처리를 위한 비지니즈 Exception 클래스
+- persistence : 데이터 접근 계층
 
 #### Global package의 하위 depth package
 - common : 전체 프로젝트에서 공통으로 사용될 수 있는 객체

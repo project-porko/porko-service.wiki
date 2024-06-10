@@ -1,4 +1,8 @@
 
+![porko-erd](https://github.com/project-porko/porko-service/assets/14158670/01543e7f-101f-4567-8433-72a2eacc2030)
+
+---
+
 ![image](https://github.com/project-porko/porko-service/assets/141790867/fdefd693-44ba-4a35-a009-510fd2fcd50d)
 
 
